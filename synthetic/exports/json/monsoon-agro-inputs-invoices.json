@@ -1,0 +1,37 @@
+{
+  "invoices": [
+    {
+      "invoice_id": "INV-510",
+      "counterparty": "Sahyadri Farmers Co-op",
+      "invoice_date": "2026-04-05",
+      "amount": "1200000.00",
+      "source": "GSTR1",
+      "gst_or_tax_ref": "GSTR-1 / 2604-0811"
+    },
+    {
+      "invoice_id": "INV-511",
+      "counterparty": "Sahyadri Farmers Co-op",
+      "invoice_date": "2026-06-10",
+      "amount": "5000000.00",
+      "source": "GSTR1",
+      "gst_or_tax_ref": "GSTR-1 / 2606-0912"
+    },
+    {
+      "invoice_id": "INV-512",
+      "counterparty": "Narmada Agri Distributors",
+      "invoice_date": "2026-07-04",
+      "amount": "4500000.00",
+      "source": "GSTR1",
+      "gst_or_tax_ref": "GSTR-1 / 2607-0144"
+    },
+    {
+      "invoice_id": "INV-513",
+      "counterparty": "Vidarbha Agro",
+      "invoice_date": "2026-08-08",
+      "amount": "3600000.00",
+      "source": "GSTR1",
+      "gst_or_tax_ref": "GSTR-1 / 2608-0301"
+    }
+  ],
+  "gstr3b_outward_total": "14300000.00"
+}

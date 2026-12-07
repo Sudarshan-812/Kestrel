@@ -1,0 +1,8 @@
+{
+  "case_id": "monsoon-agro-inputs",
+  "company": "Monsoon Agro Inputs",
+  "labels": {
+    "clean": true,
+    "seasonal": true
+  }
+}

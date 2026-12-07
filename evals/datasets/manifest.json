@@ -1,0 +1,7 @@
+{
+  "seed": 42,
+  "total_cases": 60,
+  "clean_cases": 35,
+  "seasonal_negative_controls": 12,
+  "planted_anomaly_cases": 25
+}

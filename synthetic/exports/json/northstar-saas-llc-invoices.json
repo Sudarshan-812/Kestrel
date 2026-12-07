@@ -1,0 +1,29 @@
+{
+  "invoices": [
+    {
+      "invoice_id": "INV-800",
+      "counterparty": "Stripe Settlements",
+      "invoice_date": "2026-08-05",
+      "amount": "70545.80",
+      "source": "STRIPE",
+      "gst_or_tax_ref": "ST-2026-800"
+    },
+    {
+      "invoice_id": "INV-801",
+      "counterparty": "Meridian Health Group",
+      "invoice_date": "2026-08-25",
+      "amount": "120000.00",
+      "source": "QUICKBOOKS",
+      "gst_or_tax_ref": "QB-2026-801"
+    },
+    {
+      "invoice_id": "INV-802",
+      "counterparty": "Pacific Logistics Corp",
+      "invoice_date": "2026-08-29",
+      "amount": "185000.00",
+      "source": "QUICKBOOKS",
+      "gst_or_tax_ref": "QB-2026-802"
+    }
+  ],
+  "gstr3b_outward_total": "375545.80"
+}

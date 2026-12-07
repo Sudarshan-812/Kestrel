@@ -1,0 +1,602 @@
+[
+  {
+    "case_id": "syn-clean-01",
+    "company": "Synthetic Clean Co 1",
+    "is_clean": true,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-clean-02",
+    "company": "Synthetic Clean Co 2",
+    "is_clean": true,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-clean-03",
+    "company": "Synthetic Clean Co 3",
+    "is_clean": true,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-clean-04",
+    "company": "Synthetic Clean Co 4",
+    "is_clean": true,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-clean-05",
+    "company": "Synthetic Clean Co 5",
+    "is_clean": true,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-clean-06",
+    "company": "Synthetic Clean Co 6",
+    "is_clean": true,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-clean-07",
+    "company": "Synthetic Clean Co 7",
+    "is_clean": true,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-clean-08",
+    "company": "Synthetic Clean Co 8",
+    "is_clean": true,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-clean-09",
+    "company": "Synthetic Clean Co 9",
+    "is_clean": true,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-clean-10",
+    "company": "Synthetic Clean Co 10",
+    "is_clean": true,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-clean-11",
+    "company": "Synthetic Clean Co 11",
+    "is_clean": true,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-clean-12",
+    "company": "Synthetic Clean Co 12",
+    "is_clean": true,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-clean-13",
+    "company": "Synthetic Clean Co 13",
+    "is_clean": true,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-clean-14",
+    "company": "Synthetic Clean Co 14",
+    "is_clean": true,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-clean-15",
+    "company": "Synthetic Clean Co 15",
+    "is_clean": true,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-clean-16",
+    "company": "Synthetic Clean Co 16",
+    "is_clean": true,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-clean-17",
+    "company": "Synthetic Clean Co 17",
+    "is_clean": true,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-clean-18",
+    "company": "Synthetic Clean Co 18",
+    "is_clean": true,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-clean-19",
+    "company": "Synthetic Clean Co 19",
+    "is_clean": true,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-clean-20",
+    "company": "Synthetic Clean Co 20",
+    "is_clean": true,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-clean-21",
+    "company": "Synthetic Clean Co 21",
+    "is_clean": true,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-clean-22",
+    "company": "Synthetic Clean Co 22",
+    "is_clean": true,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-clean-23",
+    "company": "Synthetic Clean Co 23",
+    "is_clean": true,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-seasonal-24",
+    "company": "Synthetic Seasonal Co 24",
+    "is_clean": true,
+    "is_seasonal_control": true,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-seasonal-25",
+    "company": "Synthetic Seasonal Co 25",
+    "is_clean": true,
+    "is_seasonal_control": true,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-seasonal-26",
+    "company": "Synthetic Seasonal Co 26",
+    "is_clean": true,
+    "is_seasonal_control": true,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-seasonal-27",
+    "company": "Synthetic Seasonal Co 27",
+    "is_clean": true,
+    "is_seasonal_control": true,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-seasonal-28",
+    "company": "Synthetic Seasonal Co 28",
+    "is_clean": true,
+    "is_seasonal_control": true,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-seasonal-29",
+    "company": "Synthetic Seasonal Co 29",
+    "is_clean": true,
+    "is_seasonal_control": true,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-seasonal-30",
+    "company": "Synthetic Seasonal Co 30",
+    "is_clean": true,
+    "is_seasonal_control": true,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-seasonal-31",
+    "company": "Synthetic Seasonal Co 31",
+    "is_clean": true,
+    "is_seasonal_control": true,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-seasonal-32",
+    "company": "Synthetic Seasonal Co 32",
+    "is_clean": true,
+    "is_seasonal_control": true,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-seasonal-33",
+    "company": "Synthetic Seasonal Co 33",
+    "is_clean": true,
+    "is_seasonal_control": true,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-seasonal-34",
+    "company": "Synthetic Seasonal Co 34",
+    "is_clean": true,
+    "is_seasonal_control": true,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-seasonal-35",
+    "company": "Synthetic Seasonal Co 35",
+    "is_clean": true,
+    "is_seasonal_control": true,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-circ-36",
+    "company": "Synthetic Circular Co 36",
+    "is_clean": false,
+    "is_seasonal_control": false,
+    "planted_circular": true,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-phantom-37",
+    "company": "Synthetic Phantom Co 37",
+    "is_clean": false,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": true,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-tamper-38",
+    "company": "Synthetic Tamper Co 38",
+    "is_clean": false,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": true,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-bounce-39",
+    "company": "Synthetic Bounce Co 39",
+    "is_clean": false,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": true
+  },
+  {
+    "case_id": "syn-circ-40",
+    "company": "Synthetic Circular Co 40",
+    "is_clean": false,
+    "is_seasonal_control": false,
+    "planted_circular": true,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-phantom-41",
+    "company": "Synthetic Phantom Co 41",
+    "is_clean": false,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": true,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-tamper-42",
+    "company": "Synthetic Tamper Co 42",
+    "is_clean": false,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": true,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-bounce-43",
+    "company": "Synthetic Bounce Co 43",
+    "is_clean": false,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": true
+  },
+  {
+    "case_id": "syn-circ-44",
+    "company": "Synthetic Circular Co 44",
+    "is_clean": false,
+    "is_seasonal_control": false,
+    "planted_circular": true,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-phantom-45",
+    "company": "Synthetic Phantom Co 45",
+    "is_clean": false,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": true,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-tamper-46",
+    "company": "Synthetic Tamper Co 46",
+    "is_clean": false,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": true,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-bounce-47",
+    "company": "Synthetic Bounce Co 47",
+    "is_clean": false,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": true
+  },
+  {
+    "case_id": "syn-circ-48",
+    "company": "Synthetic Circular Co 48",
+    "is_clean": false,
+    "is_seasonal_control": false,
+    "planted_circular": true,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-phantom-49",
+    "company": "Synthetic Phantom Co 49",
+    "is_clean": false,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": true,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-tamper-50",
+    "company": "Synthetic Tamper Co 50",
+    "is_clean": false,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": true,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-bounce-51",
+    "company": "Synthetic Bounce Co 51",
+    "is_clean": false,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": true
+  },
+  {
+    "case_id": "syn-circ-52",
+    "company": "Synthetic Circular Co 52",
+    "is_clean": false,
+    "is_seasonal_control": false,
+    "planted_circular": true,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-phantom-53",
+    "company": "Synthetic Phantom Co 53",
+    "is_clean": false,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": true,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-tamper-54",
+    "company": "Synthetic Tamper Co 54",
+    "is_clean": false,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": true,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-bounce-55",
+    "company": "Synthetic Bounce Co 55",
+    "is_clean": false,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": true
+  },
+  {
+    "case_id": "syn-circ-56",
+    "company": "Synthetic Circular Co 56",
+    "is_clean": false,
+    "is_seasonal_control": false,
+    "planted_circular": true,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-phantom-57",
+    "company": "Synthetic Phantom Co 57",
+    "is_clean": false,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": true,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-tamper-58",
+    "company": "Synthetic Tamper Co 58",
+    "is_clean": false,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": true,
+    "planted_bounce": false
+  },
+  {
+    "case_id": "syn-bounce-59",
+    "company": "Synthetic Bounce Co 59",
+    "is_clean": false,
+    "is_seasonal_control": false,
+    "planted_circular": false,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": true
+  },
+  {
+    "case_id": "syn-circ-60",
+    "company": "Synthetic Circular Co 60",
+    "is_clean": false,
+    "is_seasonal_control": false,
+    "planted_circular": true,
+    "planted_recon_mismatch": false,
+    "planted_balance_tamper": false,
+    "planted_bounce": false
+  }
+]

@@ -2,42 +2,53 @@
 
 **Clarity in every transaction.**
 
-Kestrel is a financial forensics and underwriting intelligence platform designed for fintech analysts, credit underwriters, financial investigators, and risk teams.
+Kestrel is a deterministic financial forensics and underwriting intelligence platform built for fintech analysts, credit underwriters, financial investigators, and risk teams.
 
-## Core Architectural Principles
+## Repository Structure
 
-- **Deterministic financial calculations**: Turnover, DSCR estimates, running-balance continuity, and invoice-to-bank reconciliation are computed deterministically.
-- **Evidence-backed indicators**: Every risk indicator originates from explicit rules and is traceable to underlying transaction IDs and invoice records.
-- **Constrained LLM role**: Language models are restricted to entity-resolution fallbacks and evidence-grounded narrative synthesis—never independent risk scoring.
-- **Synthetic demonstration phase**: The current frontend runs exclusively on centralized synthetic mock data (`frontend/src/data/mock/kestrelData.ts`) and is architected for future FastAPI integration.
-
-## Tech Stack
-
-- Next.js 16 (App Router) + React 19 + TypeScript (`strict: true`)
-- Tailwind CSS v4
-- Lucide React icons
-- Recharts for financial charts
-- `@xyflow/react` for interactive directed transaction networks
-- React Hook Form + Zod for frontend validation
+```
+kestrel/
+├── backend/                  # FastAPI service & deterministic forensics engine
+│   ├── adapters/             # India Pack (CSV/PDF/GSTR) & Global Pack (CSV/Plaid/Stripe/QB)
+│   ├── engine/               # Entity resolution, temporal circular graph, reconciliation, signals, metrics
+│   ├── memo/                 # Evidence-grounded memo generator & deterministic citation verifier
+│   ├── api/                  # REST API routes (/api/v1/*)
+│   ├── db/                   # Async SQLAlchemy 2.0 models, session & flagship seeder
+│   ├── schemas/              # Pydantic v2 models aligned 1:1 with frontend TypeScript
+│   ├── main.py               # FastAPI entrypoint
+│   └── config.py             # pydantic-settings configuration
+├── frontend/                 # Next.js 16 (App Router) + TypeScript + Tailwind CSS v4
+│   ├── public/
+│   └── src/
+│       ├── app/              # Marketing site + Workbench routes
+│       ├── components/       # UI, charts, @xyflow/react graph, drawers, memo
+│       ├── data/             # Synthetic fallback types/reference
+│       ├── hooks/            # React data hooks
+│       ├── lib/              # Typed FastAPI client & formatters
+│       └── types/            # Strict TypeScript interfaces
+├── synthetic/                # Modular synthetic data generators, scenarios, ground truth & exports
+├── tests/                    # unit/, integration/, adversarial/, property/ pytest suites
+├── evals/                    # 60-case benchmark harness, datasets, metrics & reports
+└── docs/                     # DECISIONS.md, DATASET_METHODOLOGY.md, BENCHMARK.md, LIMITATIONS.md
+```
 
 ## Running Locally
 
-```bash
-cd frontend
-npm install --legacy-peer-deps
+### 1. Backend (FastAPI)
+```powershell
+cd c:\Users\mrsud\kestrel
+.\backend\.venv\Scripts\uvicorn backend.main:app --reload --port 8000
+```
+
+### 2. Frontend (Next.js)
+```powershell
+cd c:\Users\mrsud\kestrel\frontend
 npm run dev
 ```
 
-Open `http://localhost:3000` in your browser.
-
-## Routes
-
-- `/` — Public landing page
-- `/product` — India Pack & Global Pack capabilities
-- `/methodology` — Deterministic rules & constrained LLM architecture
-- `/demo` — Preloaded synthetic investigation scenarios
-- `/app` — Financial Intelligence Overview
-- `/app/investigations` — Investigations directory & upload validation modal
-- `/app/investigations/[id]` — Flagship Investigation Detail (Overview, Transactions, Network Graph, Reconciliation, Behavioral Signals, Evidence, Credit Memo)
-- `/app/evidence` — Central Evidence Registry
-- `/app/settings` — Workspace & Data Source settings
+### 3. Tests & 60-Case Benchmark
+```powershell
+cd c:\Users\mrsud\kestrel
+.\backend\.venv\Scripts\pytest -v tests
+.\backend\.venv\Scripts\python -m evals.run_benchmark
+```

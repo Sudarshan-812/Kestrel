@@ -1,0 +1,8 @@
+{
+  "case_id": "northstar-saas-llc",
+  "company": "NorthStar SaaS LLC",
+  "labels": {
+    "balance_tamper": true,
+    "bounce": true
+  }
+}

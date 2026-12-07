@@ -1,0 +1,59 @@
+{
+  "runId": "eval-20261207-170359",
+  "generatedAt": "2026-12-07T17:03:59Z",
+  "totalCases": 60,
+  "cleanCases": 35,
+  "seasonalNegativeControls": 12,
+  "plantedAnomalyCases": 25,
+  "cleanSeasonalFpr": 0.0,
+  "citationFaithfulnessRate": 100.0,
+  "p50LatencyMs": 2.11,
+  "p95LatencyMs": 3.06,
+  "p99LatencyMs": 3.53,
+  "tier0RegexPct": 99.2,
+  "tier1FuzzyPct": 0.8,
+  "tier2LlmPct": 0.0,
+  "avgLlmCostUsdPerFile": 0.0,
+  "detectors": [
+    {
+      "detector": "Circular Flow",
+      "truePositives": 7,
+      "falsePositives": 0,
+      "falseNegatives": 0,
+      "trueNegatives": 53,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "detector": "Reconciliation Mismatch",
+      "truePositives": 6,
+      "falsePositives": 0,
+      "falseNegatives": 0,
+      "trueNegatives": 54,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "detector": "Balance Discontinuity",
+      "truePositives": 6,
+      "falsePositives": 0,
+      "falseNegatives": 0,
+      "trueNegatives": 54,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "detector": "NACH / ACH Bounce",
+      "truePositives": 6,
+      "falsePositives": 0,
+      "falseNegatives": 0,
+      "trueNegatives": 54,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  ]
+}
